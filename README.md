@@ -1,6 +1,6 @@
 # Hi, I'm Sujal
 
-I'm a cybersecurity student in Kathmandu, Nepal, studying BSc IT (Cybersecurity) at King's College. My focus is VAPT, SOC work and GRC, and I recently completed the Cyber Ready Nepal program at Eminence Ways as a cybersecurity intern. I'm looking for an entry-level security role.
+I'm a cybersecurity student in Kathmandu, Nepal, studying BSIT (Cybersecurity) at King's College. My focus is VAPT, SOC work and GRC, and I recently completed the Cyber Ready Nepal program at Eminence Ways as a cybersecurity intern. I'm looking for an entry-level security role.
 
 ## Featured projects
 
