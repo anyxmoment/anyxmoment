@@ -16,8 +16,6 @@ I'm a cybersecurity student in Kathmandu, Nepal, studying BSc IT (Cybersecurity)
 
 **[Capital One 2019 Breach Case Study](https://github.com/anyxmoment/capital-one-2019-breach-case-study)**: how SSRF, IMDSv1 and an over-privileged IAM role led to the breach.
 
-**[Pocket Kali](https://github.com/anyxmoment/kali-phone-workstation)**: a rooted Redmi Note 11 turned into a Kali workstation I use over SSH.
-
 More in [labs and write-ups](https://github.com/anyxmoment/labs-and-writeups).
 
 ## Toolbox
